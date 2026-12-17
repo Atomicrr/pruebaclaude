@@ -12,19 +12,19 @@
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main>
     <header>
-      <a class="id" href="./">
-        <img class="avatar" src="img/avatar.png" alt="Photo of Andrés Casas" width="52" height="52">
-        <span>
-          <span class="name">Andrés Casas</span>
-          <span class="tagline">AI safety field-building and operations · Istanbul</span>
-        </span>
-      </a>
+      <div class="id">
+        <div>
+          <h1 class="name">Andrés Casas</h1>
+          <p class="tagline">AI safety field-building and operations · Istanbul</p>
+        </div>
+        <img class="avatar" src="img/avatar.jpg" alt="Photo of Andrés Casas" width="64" height="64">
+      </div>
       <nav>
         <a href="./" aria-current="page">about</a>
         <a href="now/">now</a>
@@ -46,7 +46,10 @@
         <li>Ran iaS operations <strong>before it had an operations lead</strong>: automations, task board and monthly team meetings.</li>
         <li>Selected as <strong>1 of 40 from 260 applicants</strong> for a BEST course at UPC Barcelona.</li>
       </ul>
-      <p class="cta"><a class="button" href="https://calendar.app.google/5KviAn5UjwHTJfK47" target="_blank" rel="noopener">Book a call</a></p>
+      <div class="cta">
+        <a class="button" href="https://calendar.app.google/5KviAn5UjwHTJfK47" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">→</span></a>
+        <span class="cta-note">Working on AI safety, community building or something I could help with? Pick a time that works for you.</span>
+      </div>
     </div>
   </main>
 </body>

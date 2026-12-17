@@ -27,17 +27,10 @@ main {
 }
 
 /* Header */
-.id { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
-.avatar { width: 52px; height: 52px; border-radius: 50%; flex: none; }
-.id > span { display: flex; flex-direction: column; }
-.name {
-  font-family: "Instrument Serif", Georgia, serif;
-  font-size: 32px;
-  font-weight: 400;
-  color: var(--strong);
-  line-height: 1.05;
-}
-.tagline { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.id { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.avatar { width: 64px; height: 64px; border-radius: 12px; flex: none; object-fit: cover; }
+.name { font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--strong); line-height: 1.15; margin: 0; }
+.tagline { color: var(--muted); font-size: 15px; margin-top: 4px; }
 nav { display: flex; gap: 18px; margin-top: 20px; font-size: 15px; border-bottom: 1px solid var(--line); }
 nav a { color: var(--muted); text-decoration: none; padding-bottom: 8px; margin-bottom: -1px; border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
 nav a:hover { color: var(--strong); }
@@ -148,10 +141,14 @@ a:hover { text-decoration-color: var(--accent); }
 .bullets li { position: relative; padding-left: 14px; }
 .bullets li + li { margin-top: 3px; }
 .bullets li::before { content: ""; position: absolute; left: 1px; top: 0.6em; width: 4px; height: 4px; border-radius: 50%; background: var(--faint); }
-.cta { margin-top: 28px; }
+.cta { margin-top: 36px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .button {
-  display: inline-block; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 999px;
-  color: var(--strong); text-decoration: none; font-size: 15px; transition: background .15s, color .15s;
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 999px;
+  background: var(--accent); color: #0f1a16; font-weight: 600; font-size: 16px; text-decoration: none;
+  box-shadow: 0 0 0 0 rgba(127,209,185,.45); transition: transform .15s, box-shadow .2s;
 }
-.button:hover { background: var(--accent); color: #0f1a16; }
+.button span { transition: transform .15s; }
+.button:hover { color: #0f1a16; transform: translateY(-2px); box-shadow: 0 6px 22px rgba(127,209,185,.35); }
+.button:hover span { transform: translateX(3px); }
+.cta-note { color: var(--muted); font-size: 14px; flex: 1; min-width: 220px; }
 @media (max-width: 560px) { .bullets { margin-top: 0; } }
