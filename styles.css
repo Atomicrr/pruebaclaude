@@ -97,3 +97,6 @@ a:hover { text-decoration-color: var(--strong); }
   .dates { grid-column: 2; font-size: 14px; }
   .portrait { width: 50%; height: auto; aspect-ratio: 1; }
 }
+
+.org a { color: inherit; text-decoration-color: #444; }
+.org a:hover { color: var(--strong); text-decoration-color: var(--strong); }
