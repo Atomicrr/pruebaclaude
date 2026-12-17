@@ -100,3 +100,5 @@ a:hover { text-decoration-color: var(--strong); }
 
 .org a { color: inherit; text-decoration-color: #444; }
 .org a:hover { color: var(--strong); text-decoration-color: var(--strong); }
+
+.logo { width: 24px; height: 24px; border-radius: 6px; object-fit: contain; margin-top: 2px; }
