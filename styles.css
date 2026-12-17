@@ -116,3 +116,23 @@ a:hover { text-decoration-color: var(--strong); }
 .entries.compact .entry { grid-template-columns: 1fr; }
 .entries.compact .logo-space, .entries.compact .entry > div:last-child:empty { display: none; }
 .entries.compact .role { padding-left: 36px; }
+
+/* Short description under each work entry */
+.note { color: var(--muted); font-size: 14px; margin-top: 4px; line-height: 1.45; }
+
+/* Skills: category on top, list underneath */
+.entries.skills { gap: 12px; }
+.entries.skills .role { font-size: 15px; }
+.entries.skills .org { margin-top: 1px; }
+
+/* Highlights on the about page */
+.section-label { font-size: 14px; font-weight: 400; color: var(--muted); margin-top: 36px; margin-bottom: 10px; }
+.highlights { list-style: none; }
+.highlights li { position: relative; padding-left: 16px; }
+.highlights li + li { margin-top: 8px; }
+.highlights li::before { content: "–"; position: absolute; left: 0; color: var(--faint); }
+.highlights strong { font-weight: 500; color: var(--strong); }
+.entries.compact .org { padding-left: 36px; }
+
+.note.wide { grid-column: 2 / -1; margin-top: -8px; }
+@media (max-width: 560px) { .note.wide { grid-column: 2; margin-top: 0; } }
