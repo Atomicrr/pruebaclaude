@@ -1,5 +1,4 @@
 :root {
-  --date-col: 67px;
   --bg: #121212;
   --text: #e6e6e6;
   --strong: #f2f2f2;
@@ -77,12 +76,9 @@ a:hover { text-decoration-color: var(--accent); }
 .org { color: var(--muted); font-size: 14px; }
 .dates {
   color: var(--muted); font-size: 15px; white-space: nowrap; font-variant-numeric: tabular-nums;
-  display: grid; grid-template-columns: var(--date-col) auto var(--date-col);
+  display: flex; justify-content: flex-end;
 }
-.dates span:first-child { justify-self: end; }
 .dates .dash { padding: 0 6px; }
-.dates span:last-child { justify-self: start; }
-.dates.single { display: flex; justify-content: flex-end; width: calc(var(--date-col) * 2 + 21px); }
 .logo-space { width: 24px; height: 24px; }
 
 /* Contact */
@@ -102,7 +98,7 @@ a:hover { text-decoration-color: var(--accent); }
   main { padding-top: 48px; }
   .group { grid-template-columns: 1fr; gap: 12px; }
   .entry { grid-template-columns: 24px 1fr; row-gap: 2px; }
-  .dates { grid-column: 2; font-size: 14px; width: auto; display: flex; }
+  .dates { grid-column: 2; font-size: 14px; width: auto; display: flex; justify-content: flex-start; }
   .dates.single { justify-content: flex-start; }
   .portrait { width: 50%; height: auto; aspect-ratio: 1; }
 }
