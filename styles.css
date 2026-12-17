@@ -5,6 +5,7 @@
   --muted: #9a9a9a;
   --faint: #6b6b6b;
   --line: #262626;
+  --accent: #7fd1b9;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -26,16 +27,21 @@ main {
 }
 
 /* Header */
+.id { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
+.avatar { width: 52px; height: 52px; border-radius: 50%; flex: none; }
+.id > span { display: flex; flex-direction: column; }
 .name {
-  font-size: 28px;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 32px;
   font-weight: 400;
-  letter-spacing: -0.01em;
   color: var(--strong);
-  line-height: 1.2;
+  line-height: 1.05;
 }
-nav { display: flex; gap: 12px; margin-top: 6px; font-size: 15px; }
-nav a { color: var(--muted); text-decoration: none; transition: color .15s; }
-nav a:hover, nav a[aria-current="page"] { color: var(--strong); }
+.tagline { color: var(--muted); font-size: 14px; margin-top: 4px; }
+nav { display: flex; gap: 18px; margin-top: 20px; font-size: 15px; border-bottom: 1px solid var(--line); }
+nav a { color: var(--muted); text-decoration: none; padding-bottom: 8px; margin-bottom: -1px; border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
+nav a:hover { color: var(--strong); }
+nav a[aria-current="page"] { color: var(--strong); border-bottom-color: var(--accent); }
 
 .content { margin-top: 32px; }
 
@@ -49,7 +55,7 @@ a {
   text-decoration-thickness: 1px;
   transition: text-decoration-color .15s;
 }
-a:hover { text-decoration-color: var(--strong); }
+a:hover { text-decoration-color: var(--accent); }
 
 .portrait {
   display: block;
@@ -64,7 +70,7 @@ a:hover { text-decoration-color: var(--strong); }
 /* Work */
 .group { display: grid; grid-template-columns: 120px 1fr; gap: 0 0; }
 .group + .group { margin-top: 30px; }
-.group-label { color: var(--muted); font-size: 14px; padding-top: 2px; }
+.group-label { color: var(--accent); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; padding-top: 4px; }
 .entries { display: flex; flex-direction: column; gap: 14px; }
 .entry { display: grid; grid-template-columns: 24px 1fr auto; gap: 12px; align-items: start; }
 .badge {
@@ -126,13 +132,26 @@ a:hover { text-decoration-color: var(--strong); }
 .entries.skills .org { margin-top: 1px; }
 
 /* Highlights on the about page */
-.section-label { font-size: 14px; font-weight: 400; color: var(--muted); margin-top: 36px; margin-bottom: 10px; }
+.section-label { font-size: 12px; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-top: 36px; margin-bottom: 12px; }
 .highlights { list-style: none; }
 .highlights li { position: relative; padding-left: 16px; }
 .highlights li + li { margin-top: 8px; }
-.highlights li::before { content: "–"; position: absolute; left: 0; color: var(--faint); }
+.highlights li::before { content: ""; position: absolute; left: 2px; top: 0.62em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 .highlights strong { font-weight: 500; color: var(--strong); }
 .entries.compact .org { padding-left: 36px; }
 
 .note.wide { grid-column: 2 / -1; margin-top: -8px; }
 @media (max-width: 560px) { .note.wide { grid-column: 2; margin-top: 0; } }
+
+/* Bullet points under the main AI safety roles */
+.bullets { list-style: none; margin-top: -8px; }
+.bullets li { position: relative; padding-left: 14px; }
+.bullets li + li { margin-top: 3px; }
+.bullets li::before { content: ""; position: absolute; left: 1px; top: 0.6em; width: 4px; height: 4px; border-radius: 50%; background: var(--faint); }
+.cta { margin-top: 28px; }
+.button {
+  display: inline-block; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 999px;
+  color: var(--strong); text-decoration: none; font-size: 15px; transition: background .15s, color .15s;
+}
+.button:hover { background: var(--accent); color: #0f1a16; }
+@media (max-width: 560px) { .bullets { margin-top: 0; } }
