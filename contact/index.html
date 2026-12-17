@@ -32,9 +32,9 @@
           <div><div class="label">Calendar</div><div class="value">Meet with me</div></div>
           <svg class="arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 9l6-6M4 3h5v5"/></svg>
         </a></li>
-        <li><a href="mailto:andrescasas522@gmail.com">
+        <li><a href="#" class="js-email" data-u="andrescasas522" data-d="gmail.com">
           <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h14v10H3z M3 5.5l7 5.5 7-5.5"/></svg>
-          <div><div class="label">Email</div><div class="value">andrescasas522@gmail.com</div></div>
+          <div><div class="label">Email</div><div class="value js-email-text">andrescasas522 [at] gmail [dot] com</div></div>
           <svg class="arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 9l6-6M4 3h5v5"/></svg>
         </a></li>
         <li><a href="https://www.linkedin.com/in/andrescasass/" target="_blank" rel="noopener">
@@ -50,5 +50,14 @@
       </ul>
     </div>
   </main>
+  <script>
+    // The address is put together here so that spam bots reading the HTML do not find it.
+    document.querySelectorAll('.js-email').forEach(function (link) {
+      var address = link.dataset.u + '@' + link.dataset.d;
+      link.href = 'mailto:' + address;
+      var text = link.querySelector('.js-email-text');
+      if (text) text.textContent = address;
+    });
+  </script>
 </body>
 </html>
