@@ -1,4 +1,5 @@
 :root {
+  --date-col: 67px;
   --bg: #121212;
   --text: #e6e6e6;
   --strong: #f2f2f2;
@@ -76,12 +77,12 @@ a:hover { text-decoration-color: var(--accent); }
 .org { color: var(--muted); font-size: 14px; }
 .dates {
   color: var(--muted); font-size: 15px; white-space: nowrap; font-variant-numeric: tabular-nums;
-  width: 158px; display: grid; grid-template-columns: 1fr auto 1fr;
+  display: grid; grid-template-columns: var(--date-col) auto var(--date-col);
 }
-.dates span:first-child { justify-self: start; }
+.dates span:first-child { justify-self: end; }
 .dates .dash { padding: 0 6px; }
-.dates span:last-child { justify-self: end; }
-.dates.single { display: flex; justify-content: flex-end; }
+.dates span:last-child { justify-self: start; }
+.dates.single { display: flex; justify-content: flex-end; width: calc(var(--date-col) * 2 + 21px); }
 .logo-space { width: 24px; height: 24px; }
 
 /* Contact */
